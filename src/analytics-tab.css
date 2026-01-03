@@ -1,0 +1,143 @@
+/* ==================== ANALYTICS TAB ==================== */
+.analytics-tab {
+  padding: 24px 32px;
+  max-width: 100%;
+  overflow-y: auto;
+}
+
+.analytics-header {
+  margin-bottom: 28px;
+}
+
+.analytics-header h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--noc-text-primary);
+  margin: 0 0 8px 0;
+  letter-spacing: 0.3px;
+}
+
+.analytics-subtitle {
+  font-size: 14px;
+  color: var(--noc-text-tertiary);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Analytics Grid Layout */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 100%;
+}
+
+/* Analytics Card */
+.analytics-card {
+  background: var(--noc-surface);
+  border: 1px solid var(--noc-border);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+}
+
+.analytics-card-full {
+  grid-column: 1 / -1;
+}
+
+.analytics-card .card-header {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--noc-border);
+}
+
+.analytics-card .card-header h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--noc-text-primary);
+  margin: 0 0 4px 0;
+  letter-spacing: 0.2px;
+}
+
+.analytics-card .card-subtitle {
+  font-size: 12px;
+  color: var(--noc-text-tertiary);
+  font-weight: 400;
+}
+
+/* Chart Container */
+.analytics-card .recharts-wrapper {
+  margin: 0 auto;
+}
+
+/* No Data State for Analytics */
+.no-data-analytics {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 40px 20px;
+  color: var(--noc-text-tertiary);
+}
+
+.no-data-analytics .no-data-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+  color: var(--noc-success);
+  opacity: 0.8;
+}
+
+.no-data-analytics .no-data-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--noc-text-secondary);
+}
+
+/* Recharts Customization */
+.analytics-tab .recharts-pie-label-text {
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--noc-text-primary);
+}
+
+.analytics-tab .recharts-legend-item-text {
+  font-size: 12px;
+  color: var(--noc-text-secondary) !important;
+}
+
+.analytics-tab .recharts-tooltip-wrapper {
+  outline: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .analytics-card-full {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .analytics-tab {
+    padding: 16px 20px;
+  }
+  
+  .analytics-header h3 {
+    font-size: 20px;
+  }
+  
+  .analytics-card {
+    padding: 16px;
+    min-height: 280px;
+  }
+  
+  .analytics-grid {
+    gap: 16px;
+  }
+}
